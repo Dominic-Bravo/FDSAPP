@@ -8,8 +8,9 @@ namespace FDSServer.Data
         public AppDbContext(DbContextOptions<AppDbContext> options) : base(options)
         {
 
+
         }
 
-
+        public DbSet<FloodDataApi.FloodData> FloodData { get; set; }
     }
 }

@@ -1,6 +1,6 @@
 ﻿using Foundation;
 
-namespace FDSAPP
+namespace FDSApp
 {
     [Register("AppDelegate")]
     public class AppDelegate : MauiUIApplicationDelegate

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FDSApp.Views.LoginPage"
+             xmlns:viewmodel="clr-namespace:FDSApp.ViewModels"
+             x:DataType="viewmodel:MainPageViewModel"
+             Title="LoginPage">
+
+    <VerticalStackLayout>
+
+        <StackLayout>
+
+            <Label Text="LOG IN"
+                   HorizontalOptions="Center"
+                   FontSize="50"
+                   TextColor="DarkGreen"
+                   FontAttributes="Bold"/>
+
+            <Label Text="TO CONTINUE"
+                   FontSize="22"
+                   HorizontalOptions="Center"
+                   TextColor="DarkGreen"/>
+        </StackLayout>
+
+        <StackLayout Margin="50, 50, 50, 0">
+
+            <Entry
+                Text="{Binding LoginModel.Email}"
+                Placeholder="EMAIL"
+                HorizontalTextAlignment="Center"
+                TextColor="DarkGreen"
+                Keyboard="Email"
+                Margin="0, 30, 0, 0"
+                PlaceholderColor="DarkGreen"
+                Background="AntiqueWhite"
+            />
+
+            <Entry
+                Text="{Binding LoginModel.Password}"
+                Placeholder="PASSWORD"
+                HorizontalTextAlignment="Center"
+                TextColor="DarkGreen"
+                IsPassword="True"
+                Margin="0, 30, 0, 0"
+                PlaceholderColor="DarkGreen"
+                Background="AntiqueWhite"
+/>
+
+        </StackLayout>
+
+        <StackLayout Margin="0, 30, 0, 0">
+
+            <Grid ColumnDefinitions="*, *, *, *, * , *">
+
+                <HorizontalStackLayout>
+                    <Label Text="Forgot your password?"
+                           Grid.ColumnSpan="4"
+                           Margin="80, 10, 10, 10"
+                           FontSize="18"
+                           TextColor="DarkGreen"/>
+
+                    <Button Text="LOG IN"
+                            Command="{Binding LoginCommand}"
+                            
+                            Margin="20, 0, 25, 0"
+                            FontAttributes="Bold"
+                            WidthRequest="100"
+                            HeightRequest="50"
+                            Grid.ColumnSpan="2"
+                            BackgroundColor="DarkGreen"
+                            CornerRadius="50"/>
+                </HorizontalStackLayout>
+
+            </Grid>
+
+        </StackLayout>
+
+        <StackLayout Margin="0, 30, 0, 0">
+
+            <Grid ColumnDefinitions="*, *, *, *, * , *">
+
+                <HorizontalStackLayout>
+                    <Label Text="Create new account?"
+                           Grid.ColumnSpan="4"
+                           Margin="115, 10, 10, 10"
+                           FontSize="18"
+                           TextColor="DarkGreen"/>
+
+                    <Label Text="Sign in"
+                           Margin="-3, 10, 10, 10"
+                           FontSize="18"
+                           FontAttributes="Bold"
+                           TextColor="DarkGreen"/>
+                </HorizontalStackLayout>
+
+            </Grid>
+
+        </StackLayout>
+
+        <Label Text="FLOOD DETECTION SYSTEM" TextColor="DarkGreen" HorizontalTextAlignment="Center" Margin="0, 430, 0, 0"/>
+    </VerticalStackLayout>
+</ContentPage>

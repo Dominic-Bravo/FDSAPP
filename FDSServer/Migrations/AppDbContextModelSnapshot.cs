@@ -22,6 +22,28 @@ namespace FDSServer.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
+            modelBuilder.Entity("FDSServer.Data.FloodDataApi+FloodData", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Sensor1")
+                        .HasColumnType("nchar(100)");
+
+                    b.Property<string>("Sensor2")
+                        .HasColumnType("nchar(100)");
+
+                    b.Property<string>("Sensor3")
+                        .HasColumnType("nchar(100)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("flooddata");
+                });
+
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRole", b =>
                 {
                     b.Property<string>("Id")

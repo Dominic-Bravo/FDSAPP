@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FDSApp.Views.FrontPage"
+             xmlns:viewmodel="clr-namespace:FDSApp.ViewModels"
+             x:DataType="viewmodel:FrontPageViewModel"
+             Title="FrontPage">
+
+
+    <VerticalStackLayout>
+
+        <StackLayout Margin="-50, 20, 0, 0">
+            <Grid ColumnDefinitions="*, *, *, *, * ">
+
+                <Label Text="FLOOD DETECTION SYSTEM"
+                       TextColor="DarkGreen"
+                       FontSize="22"
+                       HorizontalTextAlignment="Center"
+                       Grid.Column="1"
+                       Grid.ColumnSpan="5"
+                />  
+                <Image Source="dotnet_bot.png"
+                       Margin="60, -15, 0, 0"
+                       Aspect="AspectFit"
+                       HeightRequest="70"
+                       Grid.Column="0"/>
+
+            </Grid>
+        </StackLayout>
+
+        <Label
+            Text="WELCOME"
+            Margin="0, 100, 0, 0"
+            HorizontalTextAlignment="Center"
+            FontSize="50"
+            FontAttributes="Bold"
+            TextColor="DarkGreen"
+    />
+
+        <Label
+            Text="ON BOARD"
+            HorizontalTextAlignment="Center"
+            FontSize="40"
+            TextColor="DarkGreen"
+    />
+
+        <StackLayout >
+            <Button
+                Text="LOG IN"
+                CornerRadius="50"
+                Margin="0, 150, 0, 45"
+                Background="DarkGreen"
+                TextColor="White"
+                HeightRequest="50"
+                WidthRequest="250"
+                BorderWidth="5"
+                Command="{Binding signUpPageCommand}"
+        />
+            <Button
+                Text="SIGN UP"
+                TextColor="White"
+                CornerRadius="50"
+                BorderWidth="5"
+                Background="DarkGreen"
+                HeightRequest="50"
+                WidthRequest="250"
+                Command="{Binding loginPageCommand}"
+                
+        />
+        </StackLayout>
+    </VerticalStackLayout>
+</ContentPage>

@@ -1,4 +1,4 @@
-﻿namespace FDSAPP
+﻿namespace FDSApp
 {
     public partial class App : Application
     {

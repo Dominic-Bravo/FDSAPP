@@ -1,7 +1,7 @@
 ﻿using ObjCRuntime;
 using UIKit;
 
-namespace FDSAPP
+namespace FDSApp
 {
     public class Program
     {

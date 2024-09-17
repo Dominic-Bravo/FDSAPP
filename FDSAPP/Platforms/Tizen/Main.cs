@@ -2,7 +2,7 @@ using Microsoft.Maui;
 using Microsoft.Maui.Hosting;
 using System;
 
-namespace FDSAPP
+namespace FDSApp
 {
     internal class Program : MauiApplication
     {

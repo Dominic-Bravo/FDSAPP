@@ -1,8 +1,8 @@
 ﻿<maui:MauiWinUIApplication
-    x:Class="FDSAPP.WinUI.App"
+    x:Class="FDSApp.WinUI.App"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:maui="using:Microsoft.Maui"
-    xmlns:local="using:FDSAPP.WinUI">
+    xmlns:local="using:FDSApp.WinUI">
 
 </maui:MauiWinUIApplication>
