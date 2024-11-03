@@ -10,7 +10,5 @@ namespace FDSServer.Data
 
 
         }
-
-        public DbSet<FloodDataApi.FloodData> FloodData { get; set; }
     }
 }

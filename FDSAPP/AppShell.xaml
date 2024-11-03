@@ -3,14 +3,13 @@
     x:Class="FDSApp.AppShell"
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-    xmlns:local="clr-namespace:FDSApp"
     xmlns:view="clr-namespace:FDSApp.Views"
     Shell.FlyoutBehavior="Disabled"
     Title="FDSApp">
 
-    <ShellContent
-        Title="Home"
-        ContentTemplate="{DataTemplate view:FrontPage}"
-        Route="MainPage" />
+    <!--<ShellContent Title="Home" ContentTemplate="{DataTemplate local:MainPage}" Route="MainPage" />-->
+    <ShellContent Title="" ContentTemplate="{DataTemplate view:FrontPage}" Route="MainPage" />
+    <ShellContent Title="" ContentTemplate="{DataTemplate view:LoginPage}" Route="LoginPage" />
+    <ShellContent Title="" ContentTemplate="{DataTemplate view:SignUpPage}" Route="SignUpPage" />
 
 </Shell>

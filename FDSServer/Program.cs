@@ -14,9 +14,15 @@ builder.Services.AddEndpointsApiExplorer();
 
 //Starting...
 builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+
+builder.Services.AddDbContext<WaterDbContext>(x =>
+{
+	var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
+	x.UseSqlServer(connectionString);
+});
 builder.Services.AddAuthentication();
 builder.Services.AddIdentityApiEndpoints<IdentityUser>()
-    .AddEntityFrameworkStores<AppDbContext>();
+        .AddEntityFrameworkStores<AppDbContext>();
 
 builder.Services.AddSwaggerGen(options =>
 {

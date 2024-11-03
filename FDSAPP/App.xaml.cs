@@ -1,4 +1,6 @@
-﻿namespace FDSApp
+﻿using FDSApp.Views;
+
+namespace FDSApp
 {
     public partial class App : Application
     {

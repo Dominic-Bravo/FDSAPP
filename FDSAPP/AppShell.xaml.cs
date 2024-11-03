@@ -10,7 +10,7 @@ namespace FDSApp
 
             Routing.RegisterRoute(nameof(LoginPage), typeof(LoginPage));
             Routing.RegisterRoute(nameof(SignUpPage), typeof(SignUpPage));
-            Routing.RegisterRoute(nameof(FloodDataPage), typeof(FloodDataPage));
+            ////Routing.RegisterRoute(nameof(FloodDataPage), typeof(FloodDataPage));
         }
     }
 }

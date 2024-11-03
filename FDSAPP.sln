@@ -7,6 +7,10 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FDSServer", "FDSServer\FDSS
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FDSApp", "FDSApp\FDSApp.csproj", "{3E8B4CA2-E66B-462D-8059-7F259B559103}"
 EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FDS.ApiClient", "FDS.ApiClient\FDS.ApiClient.csproj", "{AC6CA758-1AF6-473D-B488-E3FA05F6D813}"
+EndProject
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "FDSDBProject", "FDSDBProject\FDSDBProject.sqlproj", "{103BFDBF-7F8F-4A5B-961A-A3CEC708A690}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -23,6 +27,16 @@ Global
 		{3E8B4CA2-E66B-462D-8059-7F259B559103}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3E8B4CA2-E66B-462D-8059-7F259B559103}.Release|Any CPU.Build.0 = Release|Any CPU
 		{3E8B4CA2-E66B-462D-8059-7F259B559103}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{AC6CA758-1AF6-473D-B488-E3FA05F6D813}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC6CA758-1AF6-473D-B488-E3FA05F6D813}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC6CA758-1AF6-473D-B488-E3FA05F6D813}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC6CA758-1AF6-473D-B488-E3FA05F6D813}.Release|Any CPU.Build.0 = Release|Any CPU
+		{103BFDBF-7F8F-4A5B-961A-A3CEC708A690}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{103BFDBF-7F8F-4A5B-961A-A3CEC708A690}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{103BFDBF-7F8F-4A5B-961A-A3CEC708A690}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{103BFDBF-7F8F-4A5B-961A-A3CEC708A690}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{103BFDBF-7F8F-4A5B-961A-A3CEC708A690}.Release|Any CPU.Build.0 = Release|Any CPU
+		{103BFDBF-7F8F-4A5B-961A-A3CEC708A690}.Release|Any CPU.Deploy.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

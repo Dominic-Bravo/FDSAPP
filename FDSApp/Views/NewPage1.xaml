@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FDSApp.Views.NewPage1"
+             xmlns:micro="clr-namespace:Microcharts.Maui;assembly=Microcharts.Maui"
+             Title="NewPage1">
+
+    <ScrollView>
+        <StackLayout Padding="10">
+            <Label x:Name="LabelData1" FontSize="Large" Text="Data 1 will be displayed here" />
+            <Label x:Name="LabelData2" FontSize="Large" Text="Data 2 will be displayed here" />
+            <Label x:Name="LabelData3" FontSize="Large" Text="Data 3 will be displayed here" />
+            <Label x:Name="LabelData4" FontSize="Large" Text="Data 4 will be displayed here" />
+            <Label x:Name="LabelData5" FontSize="Large" Text="Data 5 will be displayed here" />
+
+            <micro:ChartView x:Name="chartView" HeightRequest="500" />
+        </StackLayout>
+
+
+    </ScrollView>
+
+</ContentPage>

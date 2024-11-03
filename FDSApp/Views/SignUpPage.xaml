@@ -7,7 +7,7 @@
              Title="SignUpPage">
 
     <VerticalStackLayout>
-        <Label TextColor="CadetBlue" FontAttributes="Bold" Text="{Binding UserName, StringFormat='Hello {0}'}" Margin="0,0,0,0" HorizontalOptions="End"></Label>
+        <Label TextColor="CadetBlue" FontAttributes="Bold" Text="" Margin="0,0,0,0" HorizontalOptions="End"></Label>
         <StackLayout>
 
             <Label Text="SIGN IN"
@@ -54,7 +54,7 @@
             />
 
             <Entry
-                Text="{Binding RegisterModel.Email}"
+                Text=""
                 Placeholder="EMAIL"
                 HorizontalTextAlignment="Center"
                 TextColor="DarkGreen"
@@ -64,7 +64,7 @@
                 Background="AntiqueWhite"
             />
             <Label Text="Password" />
-            <Entry Text="{Binding RegisterModel.Password}" IsPassword="True" Margin="0,0,0,5"></Entry>
+            <Entry Text="" IsPassword="True" Margin="0,0,0,5"></Entry>
         </StackLayout>
 
         <StackLayout Margin="0, 30, 0, 0">

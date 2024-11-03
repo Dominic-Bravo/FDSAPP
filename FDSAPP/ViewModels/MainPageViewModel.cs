@@ -67,7 +67,28 @@ namespace FDSApp.ViewModels
             await clientService.Login(LoginModel);
             GetUserNameFromSecuredStorage();
             GetFloodDataFromSecuredStorage();
-        }
+
+			//try
+			//{
+			//	// Attempt to log in
+			//	await clientService.Login(LoginModel);
+
+			//	// Proceed with secured storage operations if login is successful
+			//	GetUserNameFromSecuredStorage();
+			//	GetFloodDataFromSecuredStorage();
+			//}
+			//catch (UnauthorizedAccessException ex)
+			//{
+			//	// Handle the case where the user does not have the correct identity
+			//	// Log or display the exception message if necessary
+			//	await Application.Current.MainPage.DisplayAlert("Warning", "You do not have the correct identity to log in.", "OK");
+			//}
+			//catch (Exception ex)
+			//{
+			//	// Handle other potential exceptions (e.g., network issues)
+			//	await Application.Current.MainPage.DisplayAlert("Error", $"An error occurred: {ex.Message}", "OK");
+			//}
+		}
 
         [RelayCommand]
         private async Task Logout()
@@ -84,6 +105,17 @@ namespace FDSApp.ViewModels
             await Shell.Current.GoToAsync(nameof(WeatherForecastPage));
         }
 
+        [RelayCommand]
+        private async Task GoToLoginPage()
+        {
+            await Shell.Current.GoToAsync(nameof(LoginPage));
+        }
+
+        [RelayCommand]
+        private async Task GoToSignupPage()
+        {
+            await Shell.Current.GoToAsync(nameof(SignUpPage));
+        }
 
         private async void GetUserNameFromSecuredStorage()
         {

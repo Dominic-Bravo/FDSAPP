@@ -1,14 +1,13 @@
-﻿using FDSApp.ViewModels;
+using FDSApp.ViewModels;
 
-namespace FDSApp
+namespace FDSApp;
+
+public partial class MainPage : ContentPage
 {
-    public partial class MainPage : ContentPage
-    {
-        
-        public MainPage(MainPageViewModel mainPageViewModel)
-        {
-            InitializeComponent();
-            BindingContext = mainPageViewModel;
-        }
-    }
+	public MainPage(MainPageViewModel mainPageViewModel)
+	{
+		InitializeComponent();
+
+		BindingContext = mainPageViewModel;
+	}
 }

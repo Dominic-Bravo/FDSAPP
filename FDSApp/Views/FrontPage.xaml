@@ -3,7 +3,7 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="FDSApp.Views.FrontPage"
              xmlns:viewmodel="clr-namespace:FDSApp.ViewModels"
-             x:DataType="viewmodel:FrontPageViewModel"
+             x:DataType="viewmodel:MainPageViewModel"
              Title="FrontPage">
 
 
@@ -54,7 +54,7 @@
                 HeightRequest="50"
                 WidthRequest="250"
                 BorderWidth="5"
-                Command="{Binding signUpPageCommand}"
+                Command="{Binding GoToLoginPageCommand}"
         />
             <Button
                 Text="SIGN UP"
@@ -63,10 +63,9 @@
                 BorderWidth="5"
                 Background="DarkGreen"
                 HeightRequest="50"
-                WidthRequest="250"
-                Command="{Binding loginPageCommand}"
-                
-        />
+                WidthRequest="250" 
+                Command="{Binding GoToSignupPageCommand}"
+            />
         </StackLayout>
     </VerticalStackLayout>
 </ContentPage>

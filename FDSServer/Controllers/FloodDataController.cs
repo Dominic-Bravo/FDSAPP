@@ -1,79 +1,43 @@
 ﻿using FDSServer.Data;
+using FDSServer.Models;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using static FDSServer.Data.FloodDataApi;
 
-namespace FDSServer.Controllers
+namespace FDSServer.Controllers;
+
+[Route("api/[controller]")]
+[ApiController]
+public class FloodDataController : ControllerBase
 {
-    [Route("api/[controller]")]
-    [ApiController]
-    public class FloodDataController : ControllerBase
-    {
-        private readonly AppDbContext _context;
+	private readonly WaterDbContext _waterDbContext;
 
-        public FloodDataController(AppDbContext context)
-        {
-            _context = context;
-        }
+	public FloodDataController(WaterDbContext waterDbContext)
+	{
+		_waterDbContext = waterDbContext;
+	}
 
-        // GET: api/FloodData
-        [HttpGet]
-        public async Task<ActionResult<IEnumerable<FloodData>>> GetFloodData()
-        {
-            return await _context.FloodData.ToListAsync();
-        }
+	[HttpGet("{id}")]
+	public async Task<ActionResult<Flooddatum?>> GetById(int id)
+	{
+		return await _waterDbContext.Flooddata.Where(x => x.Id == id).SingleOrDefaultAsync();
+	}
 
-        [HttpGet("Top12")]
-        public async Task<ActionResult<IEnumerable<FloodData>>> GetTop12FloodData()
-        {
-            var top12FloodData = await _context.FloodData
-                .OrderByDescending(f => f.Id) 
-                .Take(12)                      
-                .ToListAsync();
+	[HttpGet]
+	public ActionResult<IEnumerable<Flooddatum>> GetAll()
+	{
+		return _waterDbContext.Flooddata;
+	}
 
-            return Ok(top12FloodData);
-        }
+	[HttpGet("EachData")]
 
-        [HttpGet("EachData")]
-        public async Task<ActionResult<IEnumerable<FloodData>>> GetEachData()
-        {
-            var top5FloodData = await _context.FloodData
-                .OrderByDescending(f => f.Id)
-                .Take(5)
-                .ToListAsync();
+	public async Task<ActionResult<IEnumerable<Flooddatum>>> GetEachData()
+	{
+		var top5FloodData = await _waterDbContext.Flooddata
+			.OrderByDescending(f => f.Id)
+			.Take(5)
+			.ToListAsync();
 
-            if (top5FloodData.Count < 5)
-            {
-                return BadRequest("Not enough entries.");
-            }
-
-            var data1 = top5FloodData[0];
-            var data2 = top5FloodData[1];
-            var data3 = top5FloodData[2];
-            var data4 = top5FloodData[3];
-            var data5 = top5FloodData[4];
-
-            var result = new
-            {
-                Data1 = data1,
-                Data2 = data2,
-                Data3 = data3,
-                Data4 = data4,
-                Data5 = data5
-            };
-
-            return Ok(result);
-        }
-
-        // POST: api/FloodData
-        [HttpPost]
-        public async Task<ActionResult<FloodData>> PostFloodData(FloodData floodData)
-        {
-            _context.FloodData.Add(floodData);
-            await _context.SaveChangesAsync();
-
-            return CreatedAtAction(nameof(GetFloodData), new { id = floodData.Id }, floodData);
-        }
-    }
+		return Ok(top5FloodData);
+	}
 }
